@@ -1,0 +1,18 @@
+{
+  "name": "FlowBoard 2027",
+  "short_name": "FlowBoard",
+  "description": "A premium, open-source Kanban workspace for planning projects and shipping great work.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f5fa",
+  "theme_color": "#6b57f5",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

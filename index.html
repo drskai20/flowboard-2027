@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="manifest" href="./site.webmanifest" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4f5fa" />
+    <meta name="author" content="drskai20" />
+    <meta
+      name="description"
+      content="FlowBoard 2027 is a premium, open-source Kanban workspace for planning projects, tracking progress, and shipping great work. Local-first, responsive, and beautifully dark."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="FlowBoard 2027 — Where Great Work Flows" />
+    <meta
+      property="og:description"
+      content="A premium, open-source Kanban workspace built with React and TypeScript. Plan projects, drag tasks to done, and make it your own."
+    />
+    <meta property="og:image" content="https://drskai20.github.io/flowboard-2027/og-cover.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="FlowBoard 2027 — Where Great Work Flows" />
+    <meta
+      name="twitter:description"
+      content="A premium, open-source Kanban workspace built with React and TypeScript."
+    />
+    <meta name="twitter:image" content="https://drskai20.github.io/flowboard-2027/og-cover.png" />
+    <link rel="canonical" href="https://drskai20.github.io/flowboard-2027/" />
+    <title>FlowBoard 2027 — Where Great Work Flows</title>
+    <script>
+      ;(() => {
+        try {
+          const stored = localStorage.getItem('flowboard:theme')
+          const theme =
+            stored === 'light' || stored === 'dark'
+              ? stored
+              : window.matchMedia('(prefers-color-scheme: dark)').matches
+                ? 'dark'
+                : 'light'
+          document.documentElement.setAttribute('data-theme', theme)
+        } catch {
+          document.documentElement.setAttribute('data-theme', 'light')
+        }
+      })()
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

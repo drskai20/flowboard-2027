@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Try the live app
+    url: https://drskai20.github.io/flowboard-2027/
+    about: Explore FlowBoard 2027 before opening an issue.
+  - name: Release notes and downloads
+    url: https://github.com/drskai20/flowboard-2027/releases
+    about: See what changed in each version and download the source.
+  - name: Contributing guide
+    url: https://github.com/drskai20/flowboard-2027/blob/main/CONTRIBUTING.md
+    about: Read setup, testing, and pull-request guidance before contributing.

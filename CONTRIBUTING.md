@@ -2,6 +2,13 @@
 
 Thanks for taking the time to make FlowBoard better. Contributions of every size are welcome — bug reports, docs fixes, design polish, tests, and new features.
 
+## Project links
+
+- **Live app:** https://drskai20.github.io/flowboard-2027/
+- **Releases:** https://github.com/drskai20/flowboard-2027/releases
+- **Changelog:** [CHANGELOG.md](CHANGELOG.md)
+- **Security policy:** [SECURITY.md](SECURITY.md)
+
 ## Quick start
 
 ```bash
@@ -52,8 +59,9 @@ Use conventional prefixes when they fit: `feat:`, `fix:`, `refactor:`, `docs:`, 
 
 - Explain **why** the change matters.
 - Include screenshots or a short clip for visual changes.
-- Confirm `npm run lint`, `npm run build`, and `npm test` pass.
+- Confirm `npm run lint`, `npm run build`, `npm test`, and `npm run test:e2e` pass.
 - Link related issues.
+- Report security concerns through [SECURITY.md](SECURITY.md), not a public pull request or issue.
 
 ## Code of conduct
 

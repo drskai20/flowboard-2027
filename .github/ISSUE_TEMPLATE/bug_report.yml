@@ -1,0 +1,86 @@
+name: Bug report
+description: Report something that is broken in FlowBoard 2027.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve FlowBoard. Please try the [live app](https://drskai20.github.io/flowboard-2027/) first and search [existing issues](https://github.com/drskai20/flowboard-2027/issues) before filing a new one.
+
+        For security concerns, follow the [security policy](https://github.com/drskai20/flowboard-2027/blob/main/SECURITY.md) instead of opening a public issue.
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: A clear description of the bug.
+      placeholder: When I drag a card to Done, ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open https://drskai20.github.io/flowboard-2027/
+        2. Click ...
+        3. Drag ...
+        4. See ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What should have happened instead?
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Board and drag-and-drop
+        - Task dialog
+        - Project dialog
+        - Search and filters
+        - Overview dashboard
+        - Theme and styling
+        - Persistence and storage
+        - Accessibility
+        - Mobile layout
+        - Documentation
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and version
+      placeholder: Chrome 131 on macOS, Safari on iPhone, ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots or recordings
+      description: Drag images or a short recording here if they help explain the problem.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      options:
+        - label: I searched existing issues and did not find a duplicate.
+          required: true
+        - label: I reproduced this on the latest live build.
+          required: true
